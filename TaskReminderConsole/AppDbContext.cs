@@ -14,7 +14,7 @@ namespace TaskReminderConsole.Data
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
             // 🔐 Replace with your actual connection string
-            optionsBuilder.UseSqlServer("Data Source=.\\sqlexpress;Initial Catalog=assigntaskdb;Integrated Security=True;Trust Server Certificate=True");
+            optionsBuilder.UseSqlServer("Server=tcp:trioaidb.database.windows.net,1433;Initial Catalog=assigntaskdb;Persist Security Info=False;User ID=teamdevplu;Password=yamaha@601;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;");
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
